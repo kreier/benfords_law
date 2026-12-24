@@ -1,4 +1,7 @@
 # Benford's law
+
+![GitHub License](https://img.shields.io/github/license/kreier/benfords_law)
+
 Some math statistics application in python
 
 This work is inspired by Matt Parker ([Stand-up Maths](https://standupmaths.com/)) video "[Why do Biden's votes not follow Benford's Law?](https://youtu.be/etx0k1nLn78?si=qWTPNqYUe9_z5BcN)" from November 2020.
